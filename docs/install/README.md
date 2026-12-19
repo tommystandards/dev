@@ -1,7 +1,7 @@
 # Install the dev plugin
 
-Add the tjentic marketplace and install the `dev` plugin in the host you use.
-Every tjentic plugin comes from that one marketplace as `<name>@tjentic`, at
+Add the tommystandards marketplace and install the `dev` plugin in the host you use.
+Every tommystandards plugin comes from that one marketplace as `<name>@tommystandards`, at
 the commit it pins. The plugin provides the development conventions and
 `dev:review`. The bundled standards resolver uses Python 3.12 or newer.
 
@@ -9,18 +9,18 @@ the commit it pins. The plugin provides the development conventions and
 
 ```sh
 claude plugin marketplace add tommystandards/marketplace
-claude plugin install dev@tjentic --scope local
+claude plugin install dev@tommystandards --scope local
 ```
 
 **Codex**
 
 ```sh
 codex plugin marketplace add tommystandards/marketplace
-codex plugin add dev@tjentic
+codex plugin add dev@tommystandards
 ```
 
 Codex enables the install for your user. For project-only use, disable
-`[plugins."dev@tjentic"]` in your user config and set `enabled = true`
+`[plugins."dev@tommystandards"]` in your user config and set `enabled = true`
 under that table in the trusted project's `.codex/config.toml`, then start a
 fresh session in the checkout.
 
@@ -34,8 +34,8 @@ in `tommystandards/marketplace`; this repository publishes no marketplace of its
 ## Contributing to this repository
 
 This repository contains Python and Markdown skills. Its project settings select
-`python`, `documentation`, `design`, `template`, `agent`, `dev` and `github` from `@tjentic` for
+`python`, `documentation`, `design`, `template`, `agent`, `dev` and `github` from `@tommystandards` for
 Claude Code and Codex. Install them from the
-[tjentic marketplace](https://github.com/tommystandards/marketplace) in the host you use,
+[tommystandards marketplace](https://github.com/tommystandards/marketplace) in the host you use,
 then start a fresh session in this checkout. A consumer installing `dev` chooses
 its own contributor plugins.
