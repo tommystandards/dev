@@ -1,6 +1,6 @@
 ---
 name: review
-description: Use when reviewing a PR, commit range, commit or working change before calling it ready, marking it ready, requesting review or merging, and when fixing findings and reviewing again, to apply the repository's adopted conventions.
+description: Use when reviewing a PR, commit range, commit or working change before calling it ready, marking it ready, requesting review or merging, and when fixing findings and reviewing again, to apply the accepted designs and adopted conventions.
 ---
 
 # Review a change
@@ -20,7 +20,7 @@ Check what the reviewer examined. If it fails, skips files, the candidate moves 
 
 ### Check against the accepted designs
 
-Read each design the change follows, in the version the user accepted, from the pull request's links or where the project keeps designs, and compare the change with it. Report each departure the user hasn't accepted, citing the design's text and the line that departs, as at least `HIGH`, and a design you can't find or read as a coverage gap.
+Read each design the change follows, in the version the user accepted, from the pull request's links or where the project keeps designs, and compare the change with it. Report each departure the user hasn't accepted, citing the design's text and the line that departs from it or the behaviour the change leaves out, as at least `HIGH`, and a design you can't find or read as a coverage gap.
 
 ### Apply the target's conventions
 
@@ -32,7 +32,7 @@ python -I /path/to/installed/scripts/conventions.py --host codex --project .   #
 
 Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with these convention skills of the active, target-selected plugins and the design check above, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review and the design check.
 
-Trace each native or convention finding through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
+Trace each native or convention finding through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect or departure once, at its highest severity, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
 
 - `CRITICAL`: an immediately exploitable security, data-loss or catastrophic availability defect.
 - `HIGH`: a likely correctness, security or boundary failure with material impact.
