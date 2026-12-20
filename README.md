@@ -28,6 +28,7 @@ subject. A project's own instructions and explicit exceptions take precedence.
 | [`dev:verification`](plugins/dev/skills/conventions/verification/SKILL.md) | Local checks, CI waits and hung checks, failing tests and suspected flakes |
 | [`dev:testing`](plugins/dev/skills/conventions/testing/SKILL.md) | Which tests to write, their tier, what they assert and when to use a test double |
 | [`dev:work-items`](plugins/dev/skills/conventions/work-items/SKILL.md) | Tracker selection, creating and resolving items |
+| [`dev:modelling`](plugins/dev/skills/conventions/modelling/SKILL.md) | One type for each thing the product is about, its life stages as state, even when another system stores it; always in an agent's instructions where its tooling reads `always-on` |
 | [`dev:comments`](plugins/dev/skills/conventions/comments/SKILL.md) | When a code comment earns its place, and how a TODO is written |
 | [`dev:logging`](plugins/dev/skills/conventions/logging/SKILL.md) | What is logged, and where routine detail goes instead |
 | [`dev:configuration`](plugins/dev/skills/conventions/configuration/SKILL.md) | Settings files: where each scope's file lives, how settings nest and are named, defaults, renamed keys and validation |
@@ -42,6 +43,12 @@ for workflows. Select them beside `dev`.
 Enable the `dev` plugin for a project to make these conventions available to
 the agent. Both clients list each convention by its description, and
 `dev:review` applies the ones the project selected.
+
+A convention marked `metadata: {always-on: true}` in its frontmatter, such as
+`dev:modelling`, is also in the agent's instructions wherever the tooling that
+starts the agent reads that key. Nothing in this repository reads it, and Claude
+Code and Codex don't: without such tooling it loads by its description, as the
+others do.
 
 ## Layout
 
