@@ -26,7 +26,7 @@ Run the [resolver](../../../scripts/conventions.py) with Python 3.12+, the revie
 python -I /path/to/installed/scripts/conventions.py --host codex --project .   # --host claude in Claude Code
 ```
 
-Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with departures from those designs and these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review.
+Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with departures from those designs and these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review and the designs.
 
 Trace each finding, native, design or convention, through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the design or convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
 
@@ -35,7 +35,7 @@ Trace each finding, native, design or convention, through its callers, across la
 - `MEDIUM`: a concrete defect with limited impact.
 - `LOW`: a concrete rule violation with small impact.
 
-End with the comparison and paths, the native reviewer's outcome, conventions applied, checks run and coverage gaps.
+End with the comparison and paths, the native reviewer's outcome, designs and conventions applied, checks run and coverage gaps.
 
 ## Acting on findings
 

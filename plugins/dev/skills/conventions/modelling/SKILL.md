@@ -9,7 +9,7 @@ metadata:
 
 Owns how the things a product is about become types.
 
-- Model each thing the product is about as one type, with the stages of its life as its state, even when another system stores it, so the domain can read it back and not only create it.
+- Model each thing the product is about, such as an order, as one type, with the stages of its life as its state, even when another system stores it, so the domain can read it back and not only create it.
 
 ## Check
 
