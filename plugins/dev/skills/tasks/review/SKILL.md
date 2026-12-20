@@ -7,11 +7,11 @@ description: Use when reviewing a PR, commit range, commit or working change bef
 
 ## Running the review
 
-Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths. Review is read-only.
+Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths and the accepted designs, or their steps, that the change builds, as the user accepted them. Review is read-only.
 
 ### Run the native reviewer
 
-Dispatch one native pass. Inside an existing native review (`codex review` or Claude's built-in `code-review`), examine the candidate directly and return findings to the caller, which applies the conventions below. Review a committed candidate in a clean checkout at the frozen head, a disposable detached one if needed, leaving the user's checkout in place. Resolve project selections in the target context, and report any selection or host inventory you can't verify there.
+Dispatch one native pass. Inside an existing native review (`codex review` or Claude's built-in `code-review`), examine the candidate directly and return findings to the caller, which applies the designs and conventions below. Review a committed candidate in a clean checkout at the frozen head, a disposable detached one if needed, leaving the user's checkout in place. Resolve project selections in the target context, and report any selection or host inventory you can't verify there.
 
 - **Codex:** from the target worktree root, run the [Codex reviewer](scripts/codex_review.py) with Python 3.12+ and `--range <base-sha> <head-sha>`, `--commit <sha>`, `--uncommitted` or `--staged`, plus `-- <paths...>` to bound it.
 - **Claude Code:** invoke the built-in `code-review` through the Skill tool with `<base-sha>..<head-sha>`, plus ` -- <quoted paths>` to bound it; for one commit, the diff it introduced; for working changes, only the pending staged, unstaged and relevant untracked changes, or just the index when asked for staged only. Keep a requested effort and omit posting and fixing flags. If the Skill tool can't call it, run `claude -p '/code-review <same target and scope>'` from the target.
@@ -26,16 +26,16 @@ Run the [resolver](../../../scripts/conventions.py) with Python 3.12+, the revie
 python -I /path/to/installed/scripts/conventions.py --host codex --project .   # --host claude in Claude Code
 ```
 
-Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review.
+Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with departures from those designs and these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review and the designs.
 
-Trace each finding, native or convention, through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
+Trace each finding, native, design or convention, through its callers, across languages, and confirm it with a focused reproduction or project check, or a departure by citing the design against the change. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the design or convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
 
 - `CRITICAL`: an immediately exploitable security, data-loss or catastrophic availability defect.
-- `HIGH`: a likely correctness, security or boundary failure with material impact.
+- `HIGH`: a likely correctness, security or boundary failure with material impact, or an unaccepted departure from an accepted design.
 - `MEDIUM`: a concrete defect with limited impact.
 - `LOW`: a concrete rule violation with small impact.
 
-End with the comparison and paths, the native reviewer's outcome, conventions applied, checks run and coverage gaps.
+End with the comparison and paths, the native reviewer's outcome, designs and conventions applied, checks run and coverage gaps.
 
 ## Acting on findings
 
