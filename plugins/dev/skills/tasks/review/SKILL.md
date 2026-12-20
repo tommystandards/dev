@@ -7,7 +7,7 @@ description: Use when reviewing a PR, commit range, commit or working change bef
 
 ## Running the review
 
-Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths, and each accepted design the change follows, as the base holds it. Review is read-only.
+Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths. Review is read-only.
 
 ### Run the native reviewer
 
@@ -18,6 +18,10 @@ Dispatch one native pass. Inside an existing native review (`codex review` or Cl
 
 Check what the reviewer examined. If it fails, skips files, the candidate moves or the runner can't honour the comparison, report the gap and continue the read-only assessment over the requested diff, naming the checks you ran.
 
+### Check against the accepted designs
+
+Read each design the change follows, in the version the user accepted, from the pull request's links or where the project keeps designs, and compare the change with it. Report each departure the user hasn't accepted, citing the design's text and the line that departs, as at least `HIGH`, and a design you can't find or read as a coverage gap.
+
 ### Apply the target's conventions
 
 Run the [resolver](../../../scripts/conventions.py) with Python 3.12+, the reviewing host and a directory holding the changed paths, once per distinct project selection:
@@ -26,16 +30,16 @@ Run the [resolver](../../../scripts/conventions.py) with Python 3.12+, the revie
 python -I /path/to/installed/scripts/conventions.py --host codex --project .   # --host claude in Claude Code
 ```
 
-Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review.
+Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with these convention skills of the active, target-selected plugins and the design check above, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review and the design check.
 
-Trace each finding, native or convention, through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Report each departure from an accepted design that the user hasn't accepted as at least `HIGH`. Rate each:
+Trace each native or convention finding through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
 
 - `CRITICAL`: an immediately exploitable security, data-loss or catastrophic availability defect.
 - `HIGH`: a likely correctness, security or boundary failure with material impact.
 - `MEDIUM`: a concrete defect with limited impact.
 - `LOW`: a concrete rule violation with small impact.
 
-End with the comparison and paths, the native reviewer's outcome, conventions applied, checks run and coverage gaps.
+End with the comparison and paths, the native reviewer's outcome, conventions applied, designs checked, checks run and coverage gaps.
 
 ## Acting on findings
 
