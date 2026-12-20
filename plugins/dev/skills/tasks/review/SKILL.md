@@ -7,7 +7,7 @@ description: Use when reviewing a PR, commit range, commit or working change bef
 
 ## Running the review
 
-Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths. Review is read-only.
+Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths, and each accepted design the change follows, as the base holds it. Review is read-only.
 
 ### Run the native reviewer
 
@@ -28,7 +28,7 @@ python -I /path/to/installed/scripts/conventions.py --host codex --project .   #
 
 Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review.
 
-Trace each finding, native or convention, through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
+Trace each finding, native or convention, through its callers, across languages, and confirm it with a focused reproduction or project check. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Report each departure from an accepted design that the user hasn't accepted as at least `HIGH`. Rate each:
 
 - `CRITICAL`: an immediately exploitable security, data-loss or catastrophic availability defect.
 - `HIGH`: a likely correctness, security or boundary failure with material impact.
