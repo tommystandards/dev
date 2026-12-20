@@ -2,7 +2,7 @@
   "author": {
     "name": "Tommy Seery"
   },
-  "description": "Apply the selected development workflow conventions and review one change against its accepted designs and the conventions its repository has adopted.",
+  "description": "Apply the selected development workflow conventions and review one change against the conventions its repository has adopted.",
   "name": "dev",
   "skills": ["./skills/conventions/", "./skills/tasks/"]
 }

@@ -3,8 +3,7 @@
 Apply these language-agnostic conventions to how a change is branched, committed,
 verified, reviewed and landed. Use `dev:review` to review a PR, commit range, or
 working change once across language and package boundaries. It checks the
-changed behavior, the accepted designs it follows and the conventions adopted
-by the target repository, then
+changed behavior and the conventions adopted by the target repository, then
 returns one set of findings.
 
 In Claude Code invoke `/dev:review` with the PR or range. In Codex select
@@ -34,7 +33,7 @@ subject. A project's own instructions and explicit exceptions take precedence.
 | [`dev:logging`](plugins/dev/skills/conventions/logging/SKILL.md) | What is logged, and where routine detail goes instead |
 | [`dev:configuration`](plugins/dev/skills/conventions/configuration/SKILL.md) | Settings files: where each scope's file lives, how settings nest and are named, defaults, renamed keys and validation |
 | [`dev:adopting-conventions`](plugins/dev/skills/tasks/adopting-conventions/SKILL.md) | Task: proposing, adopting or changing a shared convention, and resolving it against a project's instructions |
-| [`dev:review`](plugins/dev/skills/tasks/review/SKILL.md) | Task: reviewing a change with the host's native reviewer, its accepted designs and the target's conventions |
+| [`dev:review`](plugins/dev/skills/tasks/review/SKILL.md) | Task: reviewing a change with the host's native reviewer and the target's conventions |
 | [`dev:respond-comments`](plugins/dev/skills/tasks/respond-comments/SKILL.md) | Task: drafting replies to reviewers on your own pull request |
 
 GitHub conventions live in [tommystandards/github](https://github.com/tommystandards/github):
