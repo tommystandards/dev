@@ -9,11 +9,11 @@ Owns finding existing work, the branch base and name, and checkout reuse and cle
 
 - Before branching, search open PRs, unmerged remote branches and the tracker's planned changes for the same area. Put a correction to existing work on its PR's branch, and separately requested work on its own.
 - Branch from the freshly fetched `origin/<default>`, resolving the default from the remote. Merge the base into a reused branch that is clean and behind it.
-- When another goal's open PR or planned change will restructure the same code, branch from that PR's branch instead and open yours against it, or wait for the change to merge. Merge a stacked PR only after its parent has merged and it targets the default branch. When nobody is working on the planned change, or the parent closes unmerged, ask the user how to proceed.
+- When another goal's open PR or planned change will restructure the same code, branch from that PR's branch instead and open yours against it, or wait for the change to merge. When nobody is working on the planned change or the parent PR, or the parent closes unmerged, ask the user how to proceed.
 - Name a branch `<type>/<kebab-name>` in lowercase, with the repository's existing types such as `feature/`, `fix/`, `refactor/`, `docs/` and `chore/`.
 - Create every worktree at `<repository root>/.worktrees/<name>`, with `/.worktrees/` in the clone's `.git/info/exclude`.
 - Reuse a checkout only once its work is preserved and no writer, build or session uses it, checking its branch and status first. A worktree takes agent guidance only from its own tracked checkout.
-- Delete only provably dead branches: a merged or closed PR's, or one whose commits `git cherry` shows upstream, since `git branch --merged` misses squash merges. Use `git branch -d`, and `-D` only after that content check. Keep branches a worktree holds or the repository names as persistent.
+- Delete only provably dead branches: a merged or closed PR's, or one whose commits `git cherry` shows upstream, since `git branch --merged` misses squash merges. Use `git branch -d`, and `-D` only after that content check. Keep branches a worktree holds, an open PR is based on or the repository names as persistent.
 
 ```sh
 git fetch origin --prune --quiet
