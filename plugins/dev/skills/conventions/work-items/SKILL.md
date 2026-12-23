@@ -19,4 +19,4 @@ Owns which tracker records work, what an item holds, creating and linking items,
 
 ## Check
 
-Check that each item and noticed problem is in the project's tracker, searched for first and created once; that it holds why it matters and an observable done-when, proposed when nobody requested it; that a requested item holds the requester's quoted outcome, asked for when missing, with later decisions quoted; and that it was resolved only on verified evidence.
+Check that each item and noticed problem is in the project's tracker, searched for first and created once; that it holds why it matters and an observable done-when, asked of the requester when missing and proposed when nobody requested it, with the evidence seen for an unrequested item; that a requested item holds the requester's quoted outcome, with later decisions quoted; and that it was resolved only on verified evidence.
