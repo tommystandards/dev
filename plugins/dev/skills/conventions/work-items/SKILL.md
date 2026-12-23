@@ -8,15 +8,15 @@ description: Use when creating, linking, updating or closing an issue or work it
 Owns which tracker records work, what an item holds, creating and linking items, and problems noticed during other work.
 
 - Record work in the tracker the project selects, under its creation policy, and report it when the tracker refuses or fails.
-- Make a requested item hold the outcome the requester wants, quoted in their own words, why it matters, and a done-when someone can observe, as `design:requirements` defines it. Ask the requester one question for each missing part instead of inferring it.
+- Make every item hold why it matters and a done-when someone can observe, as `design:requirements` defines it. A requested item also holds the outcome the requester wants, quoted in their own words, and you ask the requester one question for each missing part instead of inferring it. An item nobody requested, such as a noticed problem or a deferred finding, holds the evidence you saw and a proposed done-when.
 - Record a requester's later decision as a comment that quotes it and names the part of the item it changes.
 - Search the tracker before creating an item, and link an existing item, branch or PR that already owns the work.
 - Create an item once. After a create times out, look it up before writing again, and complete a partly applied create, such as a missing parent or status.
-- When you notice an unrelated problem, keep the current goal and next action, tell the user, and record it in the tracker when the project and user permit, with the evidence you saw, why it matters and a proposed done-when. Fix it within the current work only when that work's acceptance depends on it. Switch goals only when asked to; a question or complaint is not a request.
+- When you notice an unrelated problem, keep the current goal and next action, tell the user, and record it in the tracker when the project and user permit. Fix it within the current work only when that work's acceptance depends on it. Switch goals only when asked to; a question or complaint is not a request.
 - Link a PR that delivers an item and move the item to In Review, continuing the PR through any tracker error.
 - Resolve an item only once its done-when is verified, which a merged PR alone does not show, and record that evidence on it. Keep an unknown cause unknown until evidence confirms one, and keep a blocked item's reason and resume condition.
 - When picking work, take the first unblocked, high-value item and say why. Rule an item out only on a fact one command settles, such as work already in flight or a decision only its owner can make.
 
 ## Check
 
-Check that each item and noticed problem is in the project's tracker, searched for first and created once; that a requested item holds the requester's quoted outcome, why and an observable done-when, asked for when missing, with later decisions quoted, and a noticed problem its evidence, why and a proposed done-when; and that it was resolved only on verified evidence.
+Check that each item and noticed problem is in the project's tracker, searched for first and created once; that it holds why it matters and an observable done-when, proposed when nobody requested it; that a requested item holds the requester's quoted outcome, asked for when missing, with later decisions quoted; and that it was resolved only on verified evidence.
