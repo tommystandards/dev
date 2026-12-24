@@ -16,8 +16,16 @@ Owns the unit of work, the path from a request to its finished outcome, how a tu
 - Fix a wrong check, rule or shared tool in the repository that owns it, or report it to the user. For an ambiguous or silent rule, propose concrete wording and keep working under the existing rule.
 - When the user proposes an approach, state its main cost and any cheaper alternative before taking it.
 - While a requested goal is unfinished, start no unrelated work, such as triage, dependency updates or standards edits, unless the user asks.
+- When you finish requested work, or the user asks where it stands, open the report with what is different for them, before any status, link or check result. For each change, say what happened or what they couldn't do before, what happens now, and whether it works for them already or what still has to happen first, such as an update, a restart or a release. Cover everything since their request, not only the last step, and say plainly what is still as it was. Name what they see or do, not the pull requests, files or rules that did it.
 - Report what was verified and how, marking unavailable evidence unknown.
+
+```text
+| Before | Now | Works for you |
+| --- | --- | --- |
+| Export stopped at 1,000 rows | It exports every row | Yes, in new windows |
+| An expired sign-in lost your draft | Nothing yet: the fix waits for your yes | No |
+```
 
 ## Check
 
-Before starting or resuming work, find existing work and choose the branch as [branching](../branching/SKILL.md) says, and finish your open PRs as [pull requests](../pull-requests/SKILL.md) says. Before ending a turn, check that each requested part is done, blocked or waiting as above.
+Before starting or resuming work, find existing work and choose the branch as [branching](../branching/SKILL.md) says, and finish your open PRs as [pull requests](../pull-requests/SKILL.md) says. Before ending a turn, check that each requested part is done, blocked or waiting as above, and that a report of finished work opens with what is different for the user: before, now, and whether it works for them yet.
