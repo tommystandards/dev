@@ -30,7 +30,7 @@ subject. A project's own instructions and explicit exceptions take precedence.
 | [`dev:work-items`](plugins/dev/skills/conventions/work-items/SKILL.md) | Tracker selection, item content, creating and resolving items |
 | [`dev:modelling`](plugins/dev/skills/conventions/modelling/SKILL.md) | One type for each thing the product is about, its life stages as state, even when another system stores it; always in an agent's instructions where its tooling reads `always-on` |
 | [`dev:comments`](plugins/dev/skills/conventions/comments/SKILL.md) | When a code comment earns its place, and how a TODO is written |
-| [`dev:workarounds`](plugins/dev/skills/conventions/workarounds/SKILL.md) | Labelling what exists only because a dependency falls short, and deleting it once an upgrade fixes that; `always-on`, as `dev:modelling` is |
+| [`dev:workarounds`](plugins/dev/skills/conventions/workarounds/SKILL.md) | Labelling what exists only because a dependency falls short, and deleting it once a new version fixes that; `always-on`, as `dev:modelling` is |
 | [`dev:logging`](plugins/dev/skills/conventions/logging/SKILL.md) | What is logged, and where routine detail goes instead |
 | [`dev:configuration`](plugins/dev/skills/conventions/configuration/SKILL.md) | Settings files: where each scope's file lives, how settings nest and are named, defaults, renamed keys and validation |
 | [`dev:adopting-conventions`](plugins/dev/skills/tasks/adopting-conventions/SKILL.md) | Task: proposing, adopting or changing a shared convention, and resolving it against a project's instructions |
