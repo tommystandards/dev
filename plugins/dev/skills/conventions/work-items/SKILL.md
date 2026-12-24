@@ -8,7 +8,7 @@ description: Use when creating, linking, updating or closing an issue or work it
 Owns which tracker records work, what an item holds, creating and linking items, and problems noticed or raised during other work.
 
 - Record work in the tracker the project selects, under its creation policy, and report it when the tracker refuses or fails. Record a problem whose cause lies in another repository the user or their organization maintains in that repository's tracker instead. In a repository someone else maintains, the current project included, write only when the user asks; until then, record the problem in the user's own project, or only in the reply when there is none.
-- Leave private details out of every item and comment, its evidence included: secrets, personal data, and paths, logs or names from a private project.
+- Leave private details out of every item and comment, its evidence included: secrets, personal data and, outside a private project's own tracker, its paths, logs and names.
 - Make every item hold why it matters and a done-when someone can observe, as `design:requirements` defines it. A requested item also holds the outcome the requester wants, quoted in their own words, and you ask the requester one question for each missing part instead of inferring it. An item nobody requested, such as a noticed problem or a deferred finding, holds the evidence you saw and a proposed done-when.
 - Record a requester's later decision as a comment that quotes it and names the part of the item it changes.
 - Search the tracker before creating an item, and link an existing item, branch or PR that already owns the work.
