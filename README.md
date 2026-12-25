@@ -28,6 +28,7 @@ subject. A project's own instructions and explicit exceptions take precedence.
 | [`dev:verification`](plugins/dev/skills/conventions/verification/SKILL.md) | Local checks, CI waits and hung checks, failing tests and suspected flakes |
 | [`dev:testing`](plugins/dev/skills/conventions/testing/SKILL.md) | Which tests to write, their tier, what they assert and when to use a test double |
 | [`dev:work-items`](plugins/dev/skills/conventions/work-items/SKILL.md) | Tracker selection, item content, creating and resolving items |
+| [`dev:refactors`](plugins/dev/skills/conventions/refactors/SKILL.md) | What new code follows while a refactor, new structure, pattern or replacement waits to be built, and removing that wording once it lands |
 | [`dev:modelling`](plugins/dev/skills/conventions/modelling/SKILL.md) | One type for each thing the product is about, its life stages as state, even when another system stores it; always in an agent's instructions where its tooling reads `always-on` |
 | [`dev:comments`](plugins/dev/skills/conventions/comments/SKILL.md) | When a code comment earns its place, and how a TODO is written |
 | [`dev:workarounds`](plugins/dev/skills/conventions/workarounds/SKILL.md) | Labelling what exists only because a dependency falls short, and deleting it once a new version fixes that; `always-on`, as `dev:modelling` is |
