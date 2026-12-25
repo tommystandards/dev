@@ -26,7 +26,7 @@ subject. A project's own instructions and explicit exceptions take precedence.
 | [`dev:commits`](plugins/dev/skills/conventions/commits/SKILL.md) | Commit cadence, staging, messages and pushing |
 | [`dev:pull-requests`](plugins/dev/skills/conventions/pull-requests/SKILL.md) | Opening, scoping, describing and landing a PR, when it is ready, what one PR contains, when a goal may split into several, and finishing open PRs before new work |
 | [`dev:verification`](plugins/dev/skills/conventions/verification/SKILL.md) | Local checks, CI waits and hung checks, failing tests and suspected flakes |
-| [`dev:testing`](plugins/dev/skills/conventions/testing/SKILL.md) | Which tests to write, their tier, what they assert and when to use a test double |
+| [`dev:testing`](plugins/dev/skills/conventions/testing/SKILL.md) | Which tests to write, their tier, what they assert, when to use a test double, how they wait and which systems they pass on |
 | [`dev:work-items`](plugins/dev/skills/conventions/work-items/SKILL.md) | Tracker selection, item content, creating and resolving items |
 | [`dev:refactors`](plugins/dev/skills/conventions/refactors/SKILL.md) | What new code follows while a refactor, new structure, pattern or replacement waits to be built, and removing that wording once it lands |
 | [`dev:modelling`](plugins/dev/skills/conventions/modelling/SKILL.md) | One type for each thing the product is about, its life stages as state, even when another system stores it; always in an agent's instructions where its tooling reads `always-on` |
