@@ -1,6 +1,8 @@
 ---
 name: pull-requests
 description: Use when opening, describing, scoping, readying, merging or cleaning up after a pull request, deciding whether a change belongs in one, before calling one ready or asking a person to review it, and before starting new work while you have open ones.
+metadata:
+  covers-commands: ["gh pr create", "gh pr ready", "gh pr merge", "gh pr edit", "az repos pr create"]
 ---
 
 # Pull requests

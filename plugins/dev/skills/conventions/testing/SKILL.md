@@ -1,6 +1,8 @@
 ---
 name: testing
 description: "Use when writing, changing or reviewing tests in any language: what to test, what a test asserts, or whether it uses a mock, fake or stub."
+metadata:
+  covers-files: ["**/tests/**", "**/test/**", "**/test_*.py", "**/*.test.*", "**/*Tests.cs"]
 ---
 
 # Testing

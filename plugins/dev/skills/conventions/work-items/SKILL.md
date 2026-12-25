@@ -1,6 +1,8 @@
 ---
 name: work-items
 description: Use when creating, linking, updating or closing an issue or work item, choosing a tracker, noting a problem found during other work, or when the user complains, reports a problem or says something keeps happening.
+metadata:
+  covers-commands: ["gh issue create", "gh issue edit", "gh issue close", "gh issue reopen", "tj item create", "tj item finish", "az boards work-item create", "az boards work-item update"]
 ---
 
 # Work items
