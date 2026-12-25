@@ -1,6 +1,6 @@
 ---
 name: refactors
-description: Use when recording, accepting or putting off a refactor, new structure, shared pattern or replacement that isn't being built now, when writing code in an area one will change, or when one lands or is dropped, to settle what new code follows until then.
+description: Use when recording, accepting or putting off a refactor, new structure, shared pattern or replacement that isn't being built now, writing code in an area one will change, or landing or dropping one, to settle what new code follows until then.
 ---
 
 # Refactors
