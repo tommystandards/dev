@@ -1,6 +1,8 @@
 ---
 name: comments
 description: Use when writing, editing or reviewing a code comment or TODO in any language, or deciding whether a comment should stay.
+metadata:
+  covers-files: ["**/*.rs", "**/*.py", "**/*.ts", "**/*.tsx", "**/*.js", "**/*.cs", "**/*.cpp", "**/*.h", "**/*.sh", "**/*.sql"]
 ---
 
 # Code comments

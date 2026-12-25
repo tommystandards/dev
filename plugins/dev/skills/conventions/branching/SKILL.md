@@ -1,6 +1,8 @@
 ---
 name: branching
 description: Use when creating, switching to, updating, reusing or deleting a branch or worktree, or starting work that needs one, to find existing work and choose the base and name.
+metadata:
+  covers-commands: ["git switch", "git checkout -b", "git worktree add", "git worktree remove", "git branch -d", "git branch -D", "git branch -m"]
 ---
 
 # Branching
