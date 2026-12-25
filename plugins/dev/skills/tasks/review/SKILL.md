@@ -26,7 +26,9 @@ Run the [resolver](../../../scripts/conventions.py) with Python 3.12+, the revie
 python -I /path/to/installed/scripts/conventions.py --host codex --project .   # --host claude in Claude Code
 ```
 
-Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with departures from those designs and these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope. Report unresolved selections, conflicting rules and resolver errors with their paths. An empty selection needs only the native review and the designs.
+Apply each relevant returned `body` to the changed behaviour in its scope, reading truncated ones at their returned paths and verifying their hashes. Supplement the native result only with departures from those designs and these convention skills of the active, target-selected plugins, leaving project instructions to the native pass. Count an identical body once per scope.
+
+The resolver finds installed plugins only. For a selected plugin it lists under `gaps` whose skills your session lists, such as one the agent's tooling loaded from a folder at launch, open its convention skills relevant to the change and apply them as returned bodies, unless their folder or manifest shows another publisher's plugin of that name. Report each plugin applied this way with the folder it was read from, the selections neither covers, conflicting rules and resolver errors with their paths. An empty selection needs only the native review and the designs.
 
 Trace each finding, native, design or convention, through its callers, across languages, and confirm it with a focused reproduction or project check, or a departure by citing the design against the change. Keep each demonstrated in-scope defect once, with its file and line, the real caller, input or upstream contract that triggers it, its consequence, and the design or convention it breaks or the failure it shows. Drop a finding nothing triggers, and add no code for it. Rate each:
 
