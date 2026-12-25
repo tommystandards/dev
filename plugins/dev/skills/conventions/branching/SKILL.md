@@ -9,7 +9,7 @@ Owns finding existing work, the branch base and name, and checkout reuse and cle
 
 - Before branching, search open PRs, unmerged remote branches and the tracker's planned changes for the same area. Put a correction to existing work on its PR's branch, and separately requested work on its own.
 - Branch from the freshly fetched `origin/<default>`, resolving the default from the remote. Merge the base into a reused branch that is clean and behind it.
-- When another goal's open PR or planned change will restructure the same code, branch from that PR's branch instead and open yours against it, or wait for the change to merge. When nobody is working on the planned change or the parent PR, or the parent closes unmerged, ask the user how to proceed.
+- When another goal's open PR or planned change will restructure the same code, branch from that PR's branch instead and open yours against it, or wait for the change to merge. When nobody is working on the planned change, follow what it says for new code, as [refactors](../refactors/SKILL.md) says. Ask the user how to proceed when it says nothing, when nobody is working on the parent PR, or when the parent closes unmerged.
 - Name a branch `<type>/<kebab-name>` in lowercase, with the repository's existing types such as `feature/`, `fix/`, `refactor/`, `docs/` and `chore/`.
 - Create every worktree at `<repository root>/.worktrees/<name>`, with `/.worktrees/` in the clone's `.git/info/exclude`.
 - Reuse a checkout only once its work is preserved and no writer, build or session uses it, checking its branch and status first. A worktree takes agent guidance only from its own tracked checkout.
@@ -26,4 +26,4 @@ git worktree add -b feature/csv-export .worktrees/csv-export "origin/$default"  
 
 ## Check
 
-Check that work continues the branch or PR that covers it, another goal's restructuring of the same code is built on or waited for, a new branch is a lowercase `<type>/<kebab-name>` in `.worktrees/` from the fresh default or that goal's PR, and only provably dead branches are deleted.
+Check that work continues the branch or PR that covers it, another goal's restructuring of the same code is built on, waited for or, when nobody is working on it, followed as it says for new code, a new branch is a lowercase `<type>/<kebab-name>` in `.worktrees/` from the fresh default or that goal's PR, and only provably dead branches are deleted.
