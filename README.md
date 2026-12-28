@@ -30,7 +30,7 @@ subject. A project's own instructions and explicit exceptions take precedence.
 | [`dev:work-items`](plugins/dev/skills/conventions/work-items/SKILL.md) | Tracker selection, item content, creating and resolving items |
 | [`dev:refactors`](plugins/dev/skills/conventions/refactors/SKILL.md) | What new code follows while a refactor, new structure, pattern or replacement waits to be built, and removing that wording once it lands |
 | [`dev:modelling`](plugins/dev/skills/conventions/modelling/SKILL.md) | One type for each thing the product is about, its life stages as state, even when another system stores it; always in an agent's instructions where its tooling reads `always-on` |
-| [`dev:comments`](plugins/dev/skills/conventions/comments/SKILL.md) | When a code comment earns its place, and how a TODO is written |
+| [`dev:comments`](plugins/dev/skills/conventions/comments/SKILL.md) | Module and file summaries, when an inline comment earns its place, and how to write a TODO |
 | [`dev:workarounds`](plugins/dev/skills/conventions/workarounds/SKILL.md) | Labelling what exists only because a dependency falls short, and deleting it once a new version fixes that; `always-on`, as `dev:modelling` is |
 | [`dev:logging`](plugins/dev/skills/conventions/logging/SKILL.md) | What is logged, and where routine detail goes instead |
 | [`dev:configuration`](plugins/dev/skills/conventions/configuration/SKILL.md) | Settings files: where each scope's file lives, how settings nest and are named, defaults, renamed keys and validation |
