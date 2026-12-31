@@ -52,6 +52,11 @@ starts the agent reads that key. Nothing in this repository reads it, and Claude
 Code and Codex don't: without such tooling it loads by its description, as the
 others do.
 
+`covers-files` and `covers-commands`, under the same `metadata`, name the files
+and commands a convention is about, written as the
+[publisher layout](https://github.com/tommystandards/plugin-template#how-a-publisher-is-laid-out)
+says. TJentic shows or names the convention to an agent at its first such step.
+
 ## Layout
 
 This repository follows the
