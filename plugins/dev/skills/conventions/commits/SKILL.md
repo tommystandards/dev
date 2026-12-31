@@ -2,7 +2,7 @@
 name: commits
 description: Use when running git add, git commit or git push, writing a commit message, or deciding when to commit or push work.
 metadata:
-  covers-commands: ["git commit"]
+  covers-commands: ["git add", "git commit", "git push", "git rebase", "git pull"]
 ---
 
 # Commits
