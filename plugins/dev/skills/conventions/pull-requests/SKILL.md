@@ -10,7 +10,7 @@ metadata:
 Owns opening, scoping, describing, readying and landing a PR, cleanup after it merges, and finishing open PRs before new work.
 
 - Open a PR from committed, pushed work on a non-default branch, up to date with its upstream and merging cleanly with its base.
-- Title it as a plain sentence of about 70 characters. The body gives why, then what by behaviour rather than commit, then what was verified and how, plus any decision, exclusion or gap that informs the reviewer. Link an accepted design under the why, and hold code whose design isn't accepted as `design:levels` says. Show a user-interface change in a screenshot or recording.
+- Title it as a plain sentence of about 70 characters. Open the body with a short before-and-after summary in plain words, enough to approve from without opening the code: for each behaviour that changes, or structure in a refactor, how it was before and how it is now, then each decision the change took. After it give why, then what was verified and how, plus any exclusion or gap that informs the reviewer. Link an accepted design under the why, and hold code whose design isn't accepted as `design:levels` says. Show a user-interface change in a screenshot or recording.
 - A PR does one whole thing, keeping together parts that only make sense together, such as a cost and the change that pays for it. Each PR builds, keeps exposed behaviour working and includes its tests. Do one goal as one PR from the default branch, or from another goal's branch where [branching](../branching/SKILL.md) says. Split it into several PRs only when `agent:lanes`' split test holds for its parts, stating each answer first: no file in common and every interface between them already merged or in an accepted design; a machine and usage that carry each part; time saved beyond each part's own build, review loop and relayed interface changes. The project or user may decide otherwise.
 - Cleanup rides along only in files the PR already changes. Before calling it ready, split out each file in `git diff --name-only <base>...HEAD` the change doesn't need.
 - Ask which branch an unrelated change belongs on, and wait for the answer, even when told to fix it urgently.
@@ -21,6 +21,12 @@ Owns opening, scoping, describing, readying and landing a PR, cleanup after it m
 - Before new work, list your open PRs (`gh pr list --state open --author @me --limit 100`): those with your attribution footer or trailer, or on a branch you created; ask when unsure. Land each whose checks pass and that waits on nothing, or ask the user to merge it where you lack authority. For one waiting on the user's decision, ask once, plainly, at the top of your reply. A rule the user stated in their own words is decided, as [adopting conventions](../../tasks/adopting-conventions/SKILL.md) says, so no PR waits in draft on it.
 - After the merge, switch the checkout to the freshly fetched default branch, retarget any open PR based on the merged branch, delete that branch and remove its worktree once nothing uses it.
 
+```text
+Before: one bad row stopped an export and lost the rest.
+Now: the export skips the bad row, finishes and lists what it skipped.
+Decision: a skipped row doesn't fail the command, since the other rows are still usable.
+```
+
 ## Check
 
-Check that the PR does one thing, its exact head has its one review within the round limit, it is the only PR for its goal unless the split test holds or the user decides otherwise, its merge is bound to that head, and your other open PRs are landed or asked about.
+Check that the body opens with what was before, what is now and each decision taken, clear without the code, that the PR does one thing, its exact head has its one review within the round limit, it is the only PR for its goal unless the split test holds or the user decides otherwise, its merge is bound to that head, and your other open PRs are landed or asked about.
