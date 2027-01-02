@@ -3,11 +3,16 @@ name: review
 description: Use when reviewing a commit, PR, range or working change, or asked whether a code fix is right, before calling one ready or merging it, and when fixing findings and reviewing again. A listed skill for documentation or designs alone goes first.
 metadata:
   covers-commands: ["tj review", "codex review"]
+  covers-moments: [review]
+  loads-on: {run: gh pr diff 12}
+  not-on: {run: git status}
 ---
 
 # Review a change
 
 ## Running the review
+
+Before reading the change, open every listed skill that covers what it touches, such as its code, tests, docs, workflows or commits.
 
 Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths and the accepted designs, or their steps, that the change builds, as the user accepted them. Review is read-only.
 

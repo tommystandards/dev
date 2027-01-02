@@ -3,6 +3,9 @@ name: verification
 description: Use when preparing to push, choosing which checks run locally and which in CI, running tests, linters or builds, waiting on CI, or handling a red run, failing test or suspected flake.
 metadata:
   covers-commands: ["git push"]
+  covers-moments: [failed-check]
+  loads-on: {run: gh run view 5 --log-failed}
+  not-on: {run: git status}
 ---
 
 # Verification

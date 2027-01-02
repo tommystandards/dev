@@ -2,7 +2,9 @@
 name: modelling
 description: Use when designing a change, or writing or reviewing a type, class, struct or record for something the product is about, including one another system stores.
 metadata:
-  always-on: true
+  covers-files: ["**/*.rs", "**/*.py", "**/*.ts", "**/*.tsx", "**/*.js", "**/*.cs", "**/*.cpp", "**/*.h", "**/*.sh", "**/*.sql", "**/*.jsx", "**/*.mjs", "**/*.c", "**/*.cc", "**/*.hpp", "**/*.ps1"]
+  loads-on: {write: src/order.rs}
+  not-on: {write: README.md}
 ---
 
 # Domain modelling

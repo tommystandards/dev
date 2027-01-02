@@ -1,6 +1,10 @@
 ---
 name: refactors
 description: Use when recording, accepting or putting off a refactor, new structure, shared pattern or replacement that isn't being built now, writing code in an area one will change, or landing or dropping one, to settle what new code follows until then.
+metadata:
+  covers-commands: ["tj item create"]
+  loads-on: {run: tj item create}
+  not-on: {run: git status}
 ---
 
 # Refactors

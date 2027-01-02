@@ -1,6 +1,10 @@
 ---
 name: adopting-conventions
 description: Use when proposing, adopting or changing a shared development convention, or when a convention leaves a choice open or meets a project's own instructions.
+metadata:
+  covers-phrases: ["from now on", "as a rule", "our convention"]
+  loads-on: {say: "From now on, squash every commit"}
+  not-on: {say: Squash these commits}
 ---
 
 # Adopting development conventions

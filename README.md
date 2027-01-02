@@ -29,9 +29,9 @@ subject. A project's own instructions and explicit exceptions take precedence.
 | [`dev:testing`](plugins/dev/skills/conventions/testing/SKILL.md) | Which tests to write, their tier, what they assert and when to use a test double |
 | [`dev:work-items`](plugins/dev/skills/conventions/work-items/SKILL.md) | Tracker selection, item content, creating and resolving items, and recording the problems and ideas the user raises |
 | [`dev:refactors`](plugins/dev/skills/conventions/refactors/SKILL.md) | What new code follows while a refactor, new structure, pattern or replacement waits to be built, and removing that wording once it lands |
-| [`dev:modelling`](plugins/dev/skills/conventions/modelling/SKILL.md) | One type for each thing the product is about, its life stages as state, even when another system stores it; always in an agent's instructions where its tooling reads `always-on` |
+| [`dev:modelling`](plugins/dev/skills/conventions/modelling/SKILL.md) | One type for each thing the product is about, its life stages as state, even when another system stores it |
 | [`dev:comments`](plugins/dev/skills/conventions/comments/SKILL.md) | When a code comment earns its place, and how a TODO is written |
-| [`dev:workarounds`](plugins/dev/skills/conventions/workarounds/SKILL.md) | Labelling what exists only because a dependency falls short, and deleting it once a new version fixes that; `always-on`, as `dev:modelling` is |
+| [`dev:workarounds`](plugins/dev/skills/conventions/workarounds/SKILL.md) | Labelling what exists only because a dependency falls short, and deleting it once a new version fixes that |
 | [`dev:logging`](plugins/dev/skills/conventions/logging/SKILL.md) | What is logged, and where routine detail goes instead |
 | [`dev:configuration`](plugins/dev/skills/conventions/configuration/SKILL.md) | Settings files: where each scope's file lives, how settings nest and are named, defaults, renamed keys and validation |
 | [`dev:adopting-conventions`](plugins/dev/skills/tasks/adopting-conventions/SKILL.md) | Task: proposing, adopting or changing a shared convention, and resolving it against a project's instructions |
@@ -46,16 +46,10 @@ Enable the `dev` plugin for a project to make these conventions available to
 the agent. Both clients list each convention by its description, and
 `dev:review` applies the ones the project selected.
 
-A convention marked `metadata: {always-on: true}` in its frontmatter, such as
-`dev:modelling`, is also in the agent's instructions wherever the tooling that
-starts the agent reads that key. Nothing in this repository reads it, and Claude
-Code and Codex don't: without such tooling it loads by its description, as the
-others do.
-
-`covers-files` and `covers-commands`, under the same `metadata`, name the files
-and commands a convention is about, written as the
-[publisher layout](https://github.com/tommystandards/plugin-template#how-a-publisher-is-laid-out)
-says. TJentic shows or names the convention to an agent at its first such step.
+Each skill's `metadata` says when it loads, in
+[TJentic's format](https://github.com/tjentic/tjentic/blob/main/docs/skill-format/README.md):
+TJentic gives an agent its text before the step it is about. Without TJentic,
+Claude Code and Codex load it by its description.
 
 ## Layout
 

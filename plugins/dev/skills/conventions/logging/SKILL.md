@@ -1,6 +1,10 @@
 ---
 name: logging
 description: Use when adding, changing or reviewing a log line, log level, metric or span attribute in any language, choosing between them, or deciding what a high-volume path may emit.
+metadata:
+  covers-text: {"**/*.rs": ["tracing::", "trace!(", "debug!(", "info!(", "warn!(", "error!("], "**/*.py": ["logging.", "logger."], "**/*.cs": ["ILogger", "_logger.", "logger."], "**/*.ts": ["console.", "logger."], "**/*.tsx": ["console.", "logger."], "**/*.js": ["console.", "logger."]}
+  loads-on: {write: src/export.rs, text: "tracing::info!(\"exported\");"}
+  not-on: {write: src/export.rs, text: "let a = 1;"}
 ---
 
 # Logging
