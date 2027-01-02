@@ -1,8 +1,6 @@
 ---
 name: adopting-conventions
 description: Use when proposing, adopting or changing a shared development convention, or when a convention leaves a choice open or meets a project's own instructions.
-metadata:
-  covers-files: ["plugins/*/skills/conventions/*/SKILL.md"]
 ---
 
 # Adopting development conventions
