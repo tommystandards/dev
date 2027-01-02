@@ -1,6 +1,10 @@
 ---
 name: respond-comments
 description: "Use when drafting replies to review comments on the user's own pull request: acknowledging a change, answering, conceding, disagreeing or deferring."
+metadata:
+  covers-moments: [findings]
+  loads-on: {run: gh pr view 12 --comments}
+  not-on: {run: gh pr view 12}
 ---
 
 # Respond to review comments
