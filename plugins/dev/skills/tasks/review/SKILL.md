@@ -1,6 +1,8 @@
 ---
 name: review
 description: Use when reviewing a commit, PR, range or working change, or asked whether a code fix is right, before calling one ready or merging it, and when fixing findings and reviewing again. A listed skill for documentation or designs alone goes first.
+metadata:
+  covers-commands: ["tj review", "codex review"]
 ---
 
 # Review a change
