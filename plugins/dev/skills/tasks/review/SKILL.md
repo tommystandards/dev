@@ -12,9 +12,7 @@ metadata:
 
 ## Running the review
 
-Before reading the change, open every listed skill that covers what it touches, such as its code, tests, docs, workflows or commits.
-
-Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths and the accepted designs, or their steps, that the change builds, as the user accepted them. Review is read-only.
+Freeze the target: a PR's merge base and head as full commit IDs, both endpoints of a two-endpoint diff, or the staged, unstaged and relevant untracked files of working changes. Read the contributor instructions for the affected paths and the accepted designs, or their steps, that the change builds, as the user accepted them. Then open each listed skill, from the plugins the target selects, that covers what the change touches, such as its code, tests, docs or workflows. Review is read-only.
 
 ### Run the native reviewer
 

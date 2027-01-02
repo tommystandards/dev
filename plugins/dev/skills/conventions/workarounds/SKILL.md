@@ -2,7 +2,8 @@
 name: workarounds
 description: Use when writing or reviewing code, configuration or instructions that make up for a bug, limit or missing feature in a library, tool, agent client, model or other dependency, or when one has a new version, to label and later delete the workaround.
 metadata:
-  covers-files: ["**/*.rs", "**/*.py", "**/*.ts", "**/*.tsx", "**/*.js", "**/*.cs", "**/*.cpp", "**/*.h", "**/*.sh", "**/*.sql", "**/*.jsx", "**/*.mjs", "**/*.c", "**/*.cc", "**/*.hpp", "**/*.ps1"]
+  covers-files: ["**/*.rs", "**/*.py", "**/*.pyi", "**/*.ts", "**/*.tsx", "**/*.mts", "**/*.cts", "**/*.js", "**/*.jsx", "**/*.mjs", "**/*.cjs", "**/*.vue", "**/*.svelte", "**/*.cs", "**/*.fs", "**/*.razor", "**/*.c", "**/*.cc", "**/*.cpp", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.go", "**/*.java", "**/*.kt", "**/*.kts", "**/*.scala", "**/*.swift", "**/*.m", "**/*.mm", "**/*.rb", "**/*.php", "**/*.dart", "**/*.ex", "**/*.exs", "**/*.lua", "**/*.sh", "**/*.bash", "**/*.ps1", "**/*.sql", "**/*.proto", "**/*.yml", "**/*.yaml", "**/*.toml", "**/*.json", "**/*.tf", "**/*.csproj", "**/*.props", "**/*.cmake", "**/CMakeLists.txt", "**/Dockerfile*", "**/AGENTS.md", "**/CLAUDE.md", "**/SKILL.md"]
+  covers-commands: ["cargo add", "cargo update", "cargo upgrade", "uv add", "uv lock", "pip install", "npm update", "pnpm update", "yarn upgrade", "dotnet add", "go get", "brew upgrade"]
   loads-on: {write: src/export.rs}
   not-on: {write: README.md}
 ---

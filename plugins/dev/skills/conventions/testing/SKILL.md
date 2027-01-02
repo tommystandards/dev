@@ -3,7 +3,7 @@ name: testing
 description: "Use when writing, changing or reviewing tests in any language: what to test, what a test asserts, or whether it uses a mock, fake or stub."
 metadata:
   covers-files: ["**/tests/**", "**/test/**", "**/test_*.py", "**/*.test.*", "**/*Tests.cs", "**/__tests__/**", "**/conftest.py", "**/*_test.*", "**/*.spec.*", "**/*Test.cs"]
-  covers-text: {"**/*.rs": ["#[test]", "#[cfg(test)]", "#[tokio::test]", "#[rstest]"]}
+  covers-text: {"**/*.rs": ["#[test]", "#[test_case", "#[cfg(test", "#[cfg(all(test", "#[cfg(any(test", "#[tokio::test", "#[rstest"]}
   loads-on: {write: src/export.rs, text: "#[test]"}
   not-on: {write: src/export.rs, text: "let a = 1;"}
 ---
